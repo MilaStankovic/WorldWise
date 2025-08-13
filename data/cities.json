@@ -1,0 +1,64 @@
+{
+  "cities": [
+    {
+      "cityName": "Lisbon",
+      "country": "Portugal",
+      "emoji": "🏢",
+      "date": "2027-10-31T15:59:59.138Z",
+      "notes": "My favorite city so far!",
+      "position": {
+        "lat": 38.727881642324164,
+        "lng": -9.140900099907554
+      },
+      "id": 73930385
+    },
+    {
+      "cityName": "Madrid",
+      "country": "Spain",
+      "emoji": "🌞",
+      "date": "2027-07-15T08:22:53.976Z",
+      "notes": "",
+      "position": {
+        "lat": 40.46635901755316,
+        "lng": -3.7133789062500004
+      },
+      "id": 17806751
+    },
+    {
+      "cityName": "Berlin",
+      "country": "Germany",
+      "emoji": "🌆",
+      "date": "2027-02-12T09:24:11.863Z",
+      "notes": "Amazing 😃",
+      "position": {
+        "lat": 52.53586782505711,
+        "lng": 13.376933665713324
+      },
+      "id": 98443197
+    },
+    {
+      "cityName": "Faro",
+      "country": "Portugal",
+      "emoji": "🇵🇹",
+      "date": "2025-06-11T12:00:56.889Z",
+      "notes": "TEST",
+      "position": {
+        "lat": "37.0163493871977",
+        "lng": "-7.932205853512523"
+      },
+      "id": 98443198
+    },
+    {
+      "cityName": "Villarta de los Montes",
+      "country": "Spain",
+      "emoji": "🇪🇸",
+      "date": "2025-06-24T10:14:00.540Z",
+      "notes": "nice",
+      "position": {
+        "lat": "39.21891095019139",
+        "lng": "-4.750651928623429"
+      },
+      "id": 98443199
+    }
+  ]
+}
